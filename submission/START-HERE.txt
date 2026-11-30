@@ -3,7 +3,7 @@ Student: Daksha Mali Patil
 Assignment: Task & Assignment Management Dashboard
 Prepared: 30 November 2026
 
-OPEN Submission-Report.html for the project report, AngularJS explanation,
+OPEN Submission-Report.pdf (recommended for Drive) or Submission-Report.html for the project report, AngularJS explanation,
 requirement mapping, screenshot gallery and evaluator instructions.
 
 CONTENTS

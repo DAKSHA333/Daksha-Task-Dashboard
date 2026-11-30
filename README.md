@@ -50,3 +50,7 @@ AngularJS is a legacy framework used here for education. This is not a productio
 - [Demo recording script](https://github.com/DAKSHA333/Daksha-Task-Dashboard/blob/main/submission/03-Documentation/Demo-Video-Script.txt)
 
 The screen recording will be added by Daksha.
+
+## PDF report for Google Drive
+
+[Download the submission PDF](https://github.com/DAKSHA333/Daksha-Task-Dashboard/raw/refs/heads/main/submission/Submission-Report.pdf). All ten screenshots are embedded.

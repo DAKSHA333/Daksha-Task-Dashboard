@@ -1,0 +1,5 @@
+Public repository created and source pushed after explicit owner approval.
+GitHub Pages enabled from main at /.
+https://github.com/DAKSHA333/Daksha-Task-Dashboard
+https://daksha333.github.io/Daksha-Task-Dashboard/
+Video is not yet recorded; the video folder contains instructions only.

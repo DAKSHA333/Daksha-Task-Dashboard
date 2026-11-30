@@ -1,0 +1,84 @@
+DEMO VIDEO SCRIPT - TASKFOLIO
+Presenter: Daksha Mali Patil | Target length: 5-6 minutes
+Use your own natural delivery; the text below is a suggested narration.
+
+BEFORE RECORDING
+Open the app and maximize the browser. Reset filters and return to Task
+dashboard. Close unrelated tabs, mute notifications and keep the microphone
+on. Test a 10-second clip and play it back to check readable text and audio.
+Keep this script on a second screen or phone. Use your preferred recorder.
+Record the browser window at a readable resolution, ideally 1080p if supported.
+
+0:00-0:25 - INTRODUCTION (show Task dashboard)
+"Hello, I am Daksha Mali Patil. This is Taskfolio, my Task and Assignment
+Management Dashboard for the three-day AngularJS practical assignment.
+It supports task creation, editing, deletion, priorities, deadlines and
+status tracking, together with a REST API demonstration."
+
+0:25-0:50 - DASHBOARD (point to cards and progress)
+"The dashboard summarizes total, pending, in-progress and completed tasks.
+The progress bar shows the percentage completed. These values update when
+the task data changes. Each task includes its description, priority, due
+date, status and actions."
+
+0:50-1:40 - CREATE AND VALIDATION (open Create task)
+"The form uses ng-model for two-way data binding. Required fields are
+validated, and the Create button stays disabled while the form is invalid."
+Show the blank form, then enter:
+Title: Prepare assignment presentation
+Description: Prepare slides and rehearse the AngularJS project walkthrough.
+Priority: High | Due date: a future date | Status: Pending
+Click Create task.
+"The new task appears immediately, and the totals update. TaskStore saves
+the record in this browser's localStorage."
+
+1:40-2:25 - UPDATE, SEARCH AND FILTER (edit your new task)
+"I can edit an existing task without changing it until I save. Here I am
+updating the title and changing the status to In Progress."
+Change title to Prepare final assignment presentation; save.
+Search for that title, show In Progress and High filters, then Reset filters.
+"Search checks the title and description. Status and priority filters work
+together, and the list can be sorted by due date, priority or newest first."
+
+2:25-2:50 - COMPLETE AND PERSIST (complete the same task, reload)
+"Marking a task complete changes its status and the progress indicator.
+Reloading shows that the saved change remains in the same browser.
+This is local browser storage, rather than a shared team database."
+
+2:50-4:05 - API INTEGRATION (open API playground)
+"TaskApi is an AngularJS service that organizes the HTTP requests."
+Click Fetch tasks; point to Loading, HTTP 200, results and response JSON.
+"This GET request retrieves sample tasks using $http. The interface handles
+loading and errors, and a failed request can be retried."
+Optionally import one sample and explain its missing deadline.
+Select a fictional local task, then Send demo request; show the response.
+"The POST request sends title, completed and userId. It returns HTTP 201 and
+the response JSON. JSONPlaceholder simulates creation and does not store the
+new record permanently. Posting does not duplicate the local task."
+
+4:05-4:35 - DELETE (return to dashboard)
+Find only the demonstration task. Click Delete, show confirmation, then confirm.
+"Deletion asks for confirmation before removing the selected task. The
+dashboard and saved local data update after confirmation. This completes
+the create, read, update and delete demonstration."
+
+4:35-5:20 - ANGULARJS EXPLANATION (open Assignment guide)
+"The application is organized into a module, controller and two services.
+ng-repeat renders task records, ng-model binds form fields, and ng-if,
+ng-show and ng-hide control conditional content. AngularJS form state manages
+validation. TaskStore handles local persistence, and TaskApi handles $http
+GET and POST requests with loading and error states."
+
+5:20-5:40 - CLOSE (return to dashboard)
+"This completes my AngularJS practical assignment demonstration. The
+submission includes the source code, screenshots, technical explanation
+and verification details. Thank you."
+Only mention a public repository or live deployment after it exists and you
+have tested its actual link. Public repository: https://github.com/DAKSHA333/Daksha-Task-Dashboard
+Live application: https://daksha333.github.io/Daksha-Task-Dashboard/
+
+AFTER RECORDING
+Play the entire video. Confirm audio, readable text, CRUD and both requests.
+Trim long pauses if needed. Export MP4 as Daksha_AngularJS_Taskfolio_Demo.mp4.
+Place it in 04-Demo-Video, then regenerate the submission ZIP after adding
+the approved repository/live links. A ZIP does not update automatically.

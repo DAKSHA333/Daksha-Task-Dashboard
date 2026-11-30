@@ -45,6 +45,8 @@ AngularJS is a legacy framework used here for education. This is not a productio
 
 - [Open the live application](https://daksha333.github.io/Daksha-Task-Dashboard/)
 - [GitHub repository](https://github.com/DAKSHA333/Daksha-Task-Dashboard)
-- Submission materials will be added after deployment verification.
+- [Submission report and screenshot gallery](https://daksha333.github.io/Daksha-Task-Dashboard/submission/Submission-Report.html)
+- [Download the submission ZIP](https://github.com/DAKSHA333/Daksha-Task-Dashboard/raw/refs/heads/main/Daksha-Taskfolio-Submission.zip)
+- [Demo recording script](https://github.com/DAKSHA333/Daksha-Task-Dashboard/blob/main/submission/03-Documentation/Demo-Video-Script.txt)
 
 The screen recording will be added by Daksha.

@@ -1,0 +1,40 @@
+TASKFOLIO - ANGULARJS INDIVIDUAL PRACTICAL SUBMISSION
+Student: Daksha Mali Patil
+Assignment: Task & Assignment Management Dashboard
+Prepared: 30 November 2026
+
+OPEN Submission-Report.html for the project report, AngularJS explanation,
+requirement mapping, screenshot gallery and evaluator instructions.
+
+CONTENTS
+01-Source-Code       Complete standalone application, bundled AngularJS/font,
+                     source documentation and automated tests.
+02-Screenshots       Ten genuine captures of the running application.
+03-Documentation     Concepts, demo script, CRUD/API walkthrough, test output,
+                     repository/publication status and run instructions.
+04-Demo-Video        Place your own MP4 recording here (instructions included).
+
+ONE ITEM STILL REQUIRED BEFORE FINAL SUBMISSION
+Record your demo and save it as:
+04-Demo-Video/Daksha_AngularJS_Taskfolio_Demo.mp4
+
+PUBLIC LINKS
+GitHub repository: https://github.com/DAKSHA333/Daksha-Task-Dashboard
+Live application: https://daksha333.github.io/Daksha-Task-Dashboard/
+Repository publication was explicitly approved by the owner.
+The source code, screenshots, documentation and submission archive are public.
+
+RUN
+Extract the ZIP first. In VS Code open 01-Source-Code and use Live Server on
+index.html. Alternatively, open a terminal in 01-Source-Code and run:
+python -m http.server 5180 --bind 127.0.0.1
+Then open http://127.0.0.1:5180/ in a modern browser.
+If port 5180 is occupied, use 5181 in both command and browser address.
+Python is needed only for that serving option; Node.js is needed only for tests.
+There is no npm install or build step. API requests require internet access.
+
+AFTER ADDING YOUR VIDEO
+Select this entire submission folder in File Explorer and use Compress to ZIP
+(or Send to > Compressed (zipped) folder). Submit the newly generated ZIP;
+the existing ZIP is a snapshot and will not automatically include new files.
+Do not include private credentials or unrelated project folders.

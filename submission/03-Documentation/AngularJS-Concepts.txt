@@ -1,0 +1,66 @@
+ANGULARJS CONCEPTS USED
+Taskfolio - Daksha Mali Patil
+
+1. Module and dependency injection
+js/services.js declares angular.module('taskApp', []). js/app.js retrieves
+that module and registers DashboardController. Array annotation names $scope,
+$timeout, TaskStore and TaskApi, so injected names survive minification.
+
+2. Controller and $scope
+DashboardController exposes task records, draft fields, filters, summary
+calculations and action handlers. The template reads these values and calls
+handlers through AngularJS directives.
+
+3. Two-way binding with ng-model
+Form fields bind to draft.title, draft.description, draft.priority,
+draft.dueDate and draft.status. Search and filter controls bind to controller
+state. The table and totals update when that state changes.
+
+4. Rendering collections with ng-repeat
+The task table repeats filtered and sorted tasks, using track by task.id for
+stable row identity. API results also use ng-repeat and track by task.id.
+Local IDs are independent of simulated API IDs, avoiding ID collisions.
+
+5. Conditional UI
+ng-if creates/removes notification, empty, validation and error elements.
+ng-show toggles the application sections and task descriptions while keeping
+them in the DOM. ng-hide hides the API introduction once results/loading/errors
+make it unnecessary.
+
+6. Forms and validation
+Named forms expose $invalid, $touched and field errors. ng-required validates
+required fields; ng-pattern with /\S/ rejects whitespace-only text. ng-disabled
+prevents invalid submissions and duplicate requests. saveTask checks validity
+again, trims text and persists only accepted values. angular.copy creates an
+isolated editing draft, so Cancel leaves the stored record unchanged.
+
+7. Events and presentation
+ng-click handles create, edit, delete, completion and navigation. ng-submit
+handles forms; ng-change persists a changed task status. ng-options builds
+select options. ng-class sets selected tabs, priority styling and completed
+text. Interpolation displays counts, progress and response details.
+
+8. Filters
+The built-in filter filter calls the matches predicate to combine text,
+priority and status. orderBy applies the selected sort key. The date filter
+formats deadlines and json displays the API response in readable form.
+
+9. Services and $http
+TaskApi separates HTTP operations from the controller. getTasks issues GET
+/todos?userId=1; createTask issues POST /todos. Requests have a 15-second
+timeout. The controller handles promise success/failure and finally clears
+loading flags. Users see loading, response status, errors and retry controls.
+
+10. Browser persistence
+TaskStore wraps localStorage serialization and loading. It validates saved
+records, converts saved dates to Date objects and keeps a deliberately empty
+task list empty. Storage failure produces an explanatory UI message.
+localStorage is a browser feature encapsulated by an AngularJS service; it is
+not a shared backend database.
+
+SCOPE OF CRUD AND API
+Create/read/update/delete of dashboard tasks is local and persistent in this
+browser. The separate API playground demonstrates real GET and POST requests.
+POST sends title, completed and userId only. JSONPlaceholder simulates creation;
+it does not save a permanent remote task. Description, deadline and priority
+remain local. Update/delete are not presented as remote API operations.

@@ -1,0 +1,50 @@
+CRUD AND API DEMONSTRATION / EVALUATOR GUIDE
+
+Start: Open the application. A new browser storage area contains six fictional
+tasks (3 Pending, 2 In Progress, 1 Completed). Existing browser data may differ.
+
+CREATE
+Click + Create task. With blank required fields, Create task stays disabled.
+Enter title: Prepare assignment presentation
+Description: Prepare slides and rehearse the AngularJS project walkthrough.
+Priority: High. Due date: choose a future date. Status: Pending.
+Click Create task. Expect the new row, a creation notification and total +1.
+
+READ / FILTER
+Search for Prepare assignment presentation. Expect only matching records.
+Try Pending/In Progress/Completed and priority filters, then Reset filters.
+Filtering changes visible rows; summary cards continue to describe all tasks.
+
+UPDATE
+Edit the new task. Change title to Prepare final assignment presentation and
+status to In Progress. Save changes. Expect the changed row and updated counts.
+Click its completion checkbox. Expect Completed and increased completion rate.
+Reload the page to verify saved changes survive in the same browser/origin.
+
+DELETE
+Click Delete for the task you created. The dialog names the target. Keep task
+cancels without changes. Confirm Delete task to remove it. Expect total -1
+and a deletion notification. Delete only the disposable demo task.
+
+GET
+Open API playground > Fetch tasks. Observe Loading and disabled request button.
+Expect HTTP 200 and 20 sample todos for userId 1, subject to API availability.
+Expand GET response JSON. Optionally Import one result: it becomes a local
+task with an unset deadline. The same remote ID cannot be imported twice.
+
+POST
+Select a local fictional task and click Send demo request. Observe Sending.
+Expect HTTP 201 and a JSON body containing title, completed, userId and id.
+This test returned ID 201. The response is simulated; reloading the API does
+not retrieve a permanently created task. Posting adds no duplicate local row.
+
+ERROR HANDLING
+On request failure the UI displays an error and permits retry; requests time
+out after 15 seconds. GET failure/retry and POST failure/retry were exercised
+with mocked adapters in the automated suite. Live browser failure injection
+was not performed. Do not claim it was in the recording.
+
+AUTOMATED CHECK
+From 01-Source-Code run: node tests/logic.test.cjs
+The included test-output.txt records the actual execution during packaging.
+The suite uses the real controller/services with isolated adapters.

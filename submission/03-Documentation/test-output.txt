@@ -1,0 +1,37 @@
+Executed on the packaged source: 30 November 2026
+
+$ node --check js/app.js
+
+Exit code: 0
+
+$ node --check js/services.js
+
+Exit code: 0
+
+$ node tests/logic.test.cjs
+PASS: Initial sample totals
+PASS: Invalid submission guard
+PASS: Create, trim and persist
+PASS: Cancel isolates edits
+PASS: Save edited task
+PASS: Search filter
+PASS: Combined status/search filtering
+PASS: Priority filtering
+PASS: Completion toggle
+PASS: Notification clears parent model
+PASS: Delete cancellation
+PASS: Delete confirmation
+PASS: GET loading and duplicate request guard
+PASS: GET error cleanup
+PASS: GET retry success
+PASS: Import duplicate prevention, no invented deadline
+PASS: POST in-flight guard
+PASS: POST network failure cleanup
+PASS: POST retry without duplicate local task
+PASS: Empty saved collection remains empty
+PASS: Dates restored from storage
+PASS: Corrupt saved data rejected
+PASS: Actual service GET parameters and POST payload
+23 checks passed.
+
+Exit code: 0

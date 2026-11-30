@@ -1,0 +1,130 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Taskfolio | Daksha - Submission Report</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3fa;color:#25213a;font:16px/1.65 system-ui,Segoe UI,sans-serif}main{max-width:1060px;margin:40px auto;padding:50px;background:white;border-radius:20px}header{border-bottom:3px solid #7055cc;padding-bottom:25px}small,.label{color:#7055cc;font-weight:700;letter-spacing:.1em}h1{font-size:42px;line-height:1.1;margin:16px 0}h2{margin-top:42px;font-size:25px}h3{font-size:18px}p{max-width:86ch}a{color:#5942b0}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #ddd8ee;text-align:left;padding:12px;vertical-align:top}th{background:#f1edf9}.notice{padding:18px;border-left:4px solid #ba8226;background:#fff8e9;margin-top:25px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}figure{margin:0;border:1px solid #e1dced;padding:16px;border-radius:12px;break-inside:avoid}img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain;background:#f4f3fa}figcaption{font-size:13px;margin-top:12px;color:#555}pre{white-space:pre-wrap;word-break:break-word;background:#f7f6fa;padding:20px;font:14px/1.7 ui-monospace,Consolas,monospace}code{background:#f0edf8;padding:2px 5px}footer{border-top:1px solid #ddd;padding-top:20px;margin-top:40px;color:#666;font-size:13px}@media(max-width:700px){main{margin:0;padding:24px;border-radius:0}.grid{grid-template-columns:1fr}h1{font-size:34px}}@media print{body{background:#fff}main{margin:0;padding:0}.notice{border:1px solid #aaa}.grid{display:block}figure{margin-bottom:25px}img{max-height:650px}a{color:inherit}h2{break-after:avoid}}
+</style></head><body><main><header><small>ANGULARJS · 3-DAY INDIVIDUAL PRACTICAL</small><h1>Taskfolio</h1><p>Task &amp; Assignment Management Dashboard</p><p><strong>Daksha Mali Patil</strong><br>Prepared: 30 November 2026</p></header>
+<div class="notice"><strong>Final submission checklist:</strong> Source, screenshots and documentation are included. The student will add the screen recording. The public <a href="https://github.com/DAKSHA333/Daksha-Task-Dashboard">GitHub repository</a> and <a href="https://daksha333.github.io/Daksha-Task-Dashboard/">live application</a> are available. Publication was approved by the owner.</div>
+<h2>1. Project overview</h2><p>Taskfolio helps users create, organize and track tasks with descriptions, priorities, deadlines and statuses. It includes searchable task records, progress summaries, browser persistence and a separate REST API playground. The implementation uses AngularJS 1.8.3, HTML, CSS and JavaScript. AngularJS and the Inter font are included locally.</p>
+<h2>2. Submission requirement mapping</h2><table><tr><th>Requirement</th><th>Included evidence</th><th>Status</th></tr><tr><td>Complete source code</td><td><a href="01-Source-Code/README.md">01-Source-Code</a>: HTML, CSS, JS, bundled dependencies, licenses and tests</td><td>Included</td></tr><tr><td>GitHub repository link</td><td><a href="03-Documentation/Repository-and-Live-Links.txt">Publication status</a></td><td>Published</td></tr><tr><td>Working application screenshots</td><td>Ten actual browser screenshots, with captions below</td><td>Included</td></tr><tr><td>Short screen-recorded demonstration</td><td><a href="03-Documentation/Demo-Video-Script.txt">Narration and recording guide</a>; designated 04-Demo-Video folder</td><td>Student to record</td></tr><tr><td>Brief AngularJS explanation</td><td>Section 5 and the accompanying text document</td><td>Included</td></tr><tr><td>CRUD and API demonstration</td><td>Working app, screenshots, walkthrough and demo script</td><td>Included; video to be added</td></tr></table>
+<h2>3. Run and review</h2><p>Extract the submission ZIP. Open <code>01-Source-Code</code> in VS Code and run <code>index.html</code> with Live Server, or open a terminal in that directory and run:</p><pre>python -m http.server 5180 --bind 127.0.0.1</pre><p>Visit <code>http://127.0.0.1:5180/</code>. If the port is already occupied, use 5181 in both the command and address. There is no build step or login. Python is required only for this server option, and Node.js only for automated tests. The API playground needs an internet connection. Localhost is not a shareable deployment URL.</p>
+<h2>4. Three-day implementation</h2><table><tr><th>Day</th><th>Implementation</th></tr><tr><td>Day 1 · Fundamentals</td><td>taskApp module, DashboardController, $scope, ng-repeat records, ng-model binding, ng-if/ng-show/ng-hide and dashboard summaries.</td></tr><tr><td>Day 2 · Forms and CRUD</td><td>Required title, description, priority, due date and status; create/edit/delete; search, status and priority filters; sorting; completion; cancel-safe editing and confirmation before deletion.</td></tr><tr><td>Day 3 · REST API</td><td>TaskApi service wraps $http GET/POST. Loading guards, timeouts, response/status display, errors and retries. Optional import adds API tasks to local records.</td></tr></table>
+<h2>5. AngularJS concepts</h2><pre>ANGULARJS CONCEPTS USED
+Taskfolio - Daksha Mali Patil
+
+1. Module and dependency injection
+js/services.js declares angular.module(&#x27;taskApp&#x27;, []). js/app.js retrieves
+that module and registers DashboardController. Array annotation names $scope,
+$timeout, TaskStore and TaskApi, so injected names survive minification.
+
+2. Controller and $scope
+DashboardController exposes task records, draft fields, filters, summary
+calculations and action handlers. The template reads these values and calls
+handlers through AngularJS directives.
+
+3. Two-way binding with ng-model
+Form fields bind to draft.title, draft.description, draft.priority,
+draft.dueDate and draft.status. Search and filter controls bind to controller
+state. The table and totals update when that state changes.
+
+4. Rendering collections with ng-repeat
+The task table repeats filtered and sorted tasks, using track by task.id for
+stable row identity. API results also use ng-repeat and track by task.id.
+Local IDs are independent of simulated API IDs, avoiding ID collisions.
+
+5. Conditional UI
+ng-if creates/removes notification, empty, validation and error elements.
+ng-show toggles the application sections and task descriptions while keeping
+them in the DOM. ng-hide hides the API introduction once results/loading/errors
+make it unnecessary.
+
+6. Forms and validation
+Named forms expose $invalid, $touched and field errors. ng-required validates
+required fields; ng-pattern with /\S/ rejects whitespace-only text. ng-disabled
+prevents invalid submissions and duplicate requests. saveTask checks validity
+again, trims text and persists only accepted values. angular.copy creates an
+isolated editing draft, so Cancel leaves the stored record unchanged.
+
+7. Events and presentation
+ng-click handles create, edit, delete, completion and navigation. ng-submit
+handles forms; ng-change persists a changed task status. ng-options builds
+select options. ng-class sets selected tabs, priority styling and completed
+text. Interpolation displays counts, progress and response details.
+
+8. Filters
+The built-in filter filter calls the matches predicate to combine text,
+priority and status. orderBy applies the selected sort key. The date filter
+formats deadlines and json displays the API response in readable form.
+
+9. Services and $http
+TaskApi separates HTTP operations from the controller. getTasks issues GET
+/todos?userId=1; createTask issues POST /todos. Requests have a 15-second
+timeout. The controller handles promise success/failure and finally clears
+loading flags. Users see loading, response status, errors and retry controls.
+
+10. Browser persistence
+TaskStore wraps localStorage serialization and loading. It validates saved
+records, converts saved dates to Date objects and keeps a deliberately empty
+task list empty. Storage failure produces an explanatory UI message.
+localStorage is a browser feature encapsulated by an AngularJS service; it is
+not a shared backend database.
+
+SCOPE OF CRUD AND API
+Create/read/update/delete of dashboard tasks is local and persistent in this
+browser. The separate API playground demonstrates real GET and POST requests.
+POST sends title, completed and userId only. JSONPlaceholder simulates creation;
+it does not save a permanent remote task. Description, deadline and priority
+remain local. Update/delete are not presented as remote API operations.
+</pre>
+<h2>6. CRUD and API review walkthrough</h2><pre>CRUD AND API DEMONSTRATION / EVALUATOR GUIDE
+
+Start: Open the application. A new browser storage area contains six fictional
+tasks (3 Pending, 2 In Progress, 1 Completed). Existing browser data may differ.
+
+CREATE
+Click + Create task. With blank required fields, Create task stays disabled.
+Enter title: Prepare assignment presentation
+Description: Prepare slides and rehearse the AngularJS project walkthrough.
+Priority: High. Due date: choose a future date. Status: Pending.
+Click Create task. Expect the new row, a creation notification and total +1.
+
+READ / FILTER
+Search for Prepare assignment presentation. Expect only matching records.
+Try Pending/In Progress/Completed and priority filters, then Reset filters.
+Filtering changes visible rows; summary cards continue to describe all tasks.
+
+UPDATE
+Edit the new task. Change title to Prepare final assignment presentation and
+status to In Progress. Save changes. Expect the changed row and updated counts.
+Click its completion checkbox. Expect Completed and increased completion rate.
+Reload the page to verify saved changes survive in the same browser/origin.
+
+DELETE
+Click Delete for the task you created. The dialog names the target. Keep task
+cancels without changes. Confirm Delete task to remove it. Expect total -1
+and a deletion notification. Delete only the disposable demo task.
+
+GET
+Open API playground &gt; Fetch tasks. Observe Loading and disabled request button.
+Expect HTTP 200 and 20 sample todos for userId 1, subject to API availability.
+Expand GET response JSON. Optionally Import one result: it becomes a local
+task with an unset deadline. The same remote ID cannot be imported twice.
+
+POST
+Select a local fictional task and click Send demo request. Observe Sending.
+Expect HTTP 201 and a JSON body containing title, completed, userId and id.
+This test returned ID 201. The response is simulated; reloading the API does
+not retrieve a permanently created task. Posting adds no duplicate local row.
+
+ERROR HANDLING
+On request failure the UI displays an error and permits retry; requests time
+out after 15 seconds. GET failure/retry and POST failure/retry were exercised
+with mocked adapters in the automated suite. Live browser failure injection
+was not performed. Do not claim it was in the recording.
+
+AUTOMATED CHECK
+From 01-Source-Code run: node tests/logic.test.cjs
+The included test-output.txt records the actual execution during packaging.
+The suite uses the real controller/services with isolated adapters.
+</pre>
+<h2>7. Working application screenshots</h2><p>Captured from the running local application on 30 November 2026. Click an image to open the full capture. The temporary demonstration record was removed afterwards, leaving the six sample tasks. Images are evidence of actual UI states, not design mockups.</p><div class="grid"><figure><h3>Dashboard overview</h3><a href="02-Screenshots/01-Dashboard.jpg"><img loading="lazy" src="02-Screenshots/01-Dashboard.jpg" alt="Dashboard overview"></a><figcaption>Six sample tasks, status totals, progress and the task table. The screenshot reflects the browser viewport used during capture; the table scrolls horizontally on narrow screens.</figcaption></figure><figure><h3>Create task form</h3><a href="02-Screenshots/02-Create-task-form.jpg"><img loading="lazy" src="02-Screenshots/02-Create-task-form.jpg" alt="Create task form"></a><figcaption>Required fields populated with a fictional demonstration task.</figcaption></figure><figure><h3>Created task and search</h3><a href="02-Screenshots/03-Created-task-and-search.jpg"><img loading="lazy" src="02-Screenshots/03-Created-task-and-search.jpg" alt="Created task and search"></a><figcaption>The created record is displayed using a matching search query.</figcaption></figure><figure><h3>Edit task form</h3><a href="02-Screenshots/04-Edit-task.jpg"><img loading="lazy" src="02-Screenshots/04-Edit-task.jpg" alt="Edit task form"></a><figcaption>Editing the draft title and status before saving.</figcaption></figure><figure><h3>Updated task marked completed</h3><a href="02-Screenshots/05-Updated-and-completed.jpg"><img loading="lazy" src="02-Screenshots/05-Updated-and-completed.jpg" alt="Updated task marked completed"></a><figcaption>The saved title and Completed status are visible in the task row.</figcaption></figure><figure><h3>Delete confirmation</h3><a href="02-Screenshots/06-Delete-confirmation.jpg"><img loading="lazy" src="02-Screenshots/06-Delete-confirmation.jpg" alt="Delete confirmation"></a><figcaption>The dialog identifies the record and offers cancellation or deletion.</figcaption></figure><figure><h3>Deletion result</h3><a href="02-Screenshots/07-Deleted-task.jpg"><img loading="lazy" src="02-Screenshots/07-Deleted-task.jpg" alt="Deletion result"></a><figcaption>The deletion notification and restored total of six tasks.</figcaption></figure><figure><h3>GET request result</h3><a href="02-Screenshots/08-API-GET-and-POST.jpg"><img loading="lazy" src="02-Screenshots/08-API-GET-and-POST.jpg" alt="GET request result"></a><figcaption>HTTP 200 and 20 sample tasks; the POST result is shown separately below.</figcaption></figure><figure><h3>Assignment guide</h3><a href="02-Screenshots/09-Assignment-guide.jpg"><img loading="lazy" src="02-Screenshots/09-Assignment-guide.jpg" alt="Assignment guide"></a><figcaption>The in-app learning guide maps the implementation to the three assignment days.</figcaption></figure><figure><h3>POST request result</h3><a href="02-Screenshots/10-API-POST-response.jpg"><img loading="lazy" src="02-Screenshots/10-API-POST-response.jpg" alt="POST request result"></a><figcaption>Actual HTTP 201 response and returned JSON. JSONPlaceholder does not persist this creation.</figcaption></figure></div>
+<h2>8. Verification</h2><p>Both JavaScript syntax checks and all 23 automated logic checks passed on the packaged source. The browser walkthrough exercised CRUD and real HTTP GET 200 / POST 201 responses. Request failures and retries were checked with mocked adapters, not live network failure injection. See <a href="03-Documentation/test-output.txt">the actual test output</a> and <a href="01-Source-Code/VERIFICATION.md">verification notes</a>.</p>
+<h2>9. Data behavior and limits</h2><p>Task data stays in localStorage for the current browser and origin. There is no authentication or shared database. Changing origin or clearing browser storage changes the available saved data. The sample API simulates POST creation without permanent remote storage; local edit and delete operations do not issue remote PUT or DELETE requests. Imported API records have no deadline until edited. AngularJS is used for this educational assignment.</p>
+<h2>10. Finish the submission</h2><ol><li>Record the walkthrough using <a href="03-Documentation/Demo-Video-Script.txt">the supplied script</a> and place the MP4 in <code>04-Demo-Video</code>.</li><li>Use the public GitHub repository and live application links listed above in your submission.</li><li>Regenerate the ZIP after adding your video and the verified links, then submit the updated archive.</li></ol><footer>Taskfolio · Daksha Mali Patil · AngularJS individual practical assignment</footer></main></body></html>

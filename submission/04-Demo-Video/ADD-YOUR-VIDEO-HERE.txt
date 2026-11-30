@@ -1,0 +1,7 @@
+Save your screen recording in this folder as:
+Daksha_AngularJS_Taskfolio_Demo.mp4
+
+No video has been generated or recorded. You will record it yourself.
+Use ../03-Documentation/Demo-Video-Script.txt for narration and preparation.
+Verify sound, legibility, CRUD and API GET/POST before submission.
+Recreate the ZIP after adding the video; the existing ZIP is a snapshot.

@@ -1,0 +1,10 @@
+TASKFOLIO - PUBLIC LINKS
+
+GitHub repository: https://github.com/DAKSHA333/Daksha-Task-Dashboard
+Live application: https://daksha333.github.io/Daksha-Task-Dashboard/
+Submission report: https://daksha333.github.io/Daksha-Task-Dashboard/submission/Submission-Report.html
+
+Repository visibility: Public
+Source: main branch, repository root
+Published with explicit owner approval.
+Video: Daksha will record and add the MP4.

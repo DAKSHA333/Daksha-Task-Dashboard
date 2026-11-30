@@ -1,0 +1,29 @@
+01-Dashboard.jpg
+Dashboard overview: Six sample tasks, status totals, progress and the task table. The screenshot reflects the browser viewport used during capture; the table scrolls horizontally on narrow screens.
+
+02-Create-task-form.jpg
+Create task form: Required fields populated with a fictional demonstration task.
+
+03-Created-task-and-search.jpg
+Created task and search: The created record is displayed using a matching search query.
+
+04-Edit-task.jpg
+Edit task form: Editing the draft title and status before saving.
+
+05-Updated-and-completed.jpg
+Updated task marked completed: The saved title and Completed status are visible in the task row.
+
+06-Delete-confirmation.jpg
+Delete confirmation: The dialog identifies the record and offers cancellation or deletion.
+
+07-Deleted-task.jpg
+Deletion result: The deletion notification and restored total of six tasks.
+
+08-API-GET-and-POST.jpg
+GET request result: HTTP 200 and 20 sample tasks; the POST result is shown separately below.
+
+09-Assignment-guide.jpg
+Assignment guide: The in-app learning guide maps the implementation to the three assignment days.
+
+10-API-POST-response.jpg
+POST request result: Actual HTTP 201 response and returned JSON. JSONPlaceholder does not persist this creation.
